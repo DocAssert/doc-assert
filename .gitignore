@@ -3,3 +3,4 @@
 .DS_Store
 .idea/
 tests/sample-api/backend.log
+tests/functional/backend.log
